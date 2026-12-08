@@ -1,0 +1,24 @@
+﻿image,issue,status,reason,reviewer
+d22_wb18.jpg,"Thiếu child_seat S5: prelabel có box (562,173,915,639) nhưng bị xóa ở lượt gán đầu",fixed,"Ảnh tối; tăng sáng thấy rõ ghế trẻ em quay mặt về trước ở bên phải ảnh. C thêm lại box (550,178,843,624), occluded=1",Nguyễn Văn Nhất
+d22_wb15.jpg,R_CHILD_REVIEW_FLAG: box trẻ S5 chưa bật can_review; cạnh phải xbr=832 lấn sang ghế,fixed,"Bé ngồi trên ghế trẻ em nên age=child có căn cứ. Bật can_review, kéo xbr về 811 (bản độc lập của D: 782)",Nguyễn Văn Nhất
+d22_wb20.jpg,R_CHILD_REVIEW_FLAG: box trẻ S5 chưa bật can_review,fixed,Bé ngồi trên ghế trẻ em S5. Đã bật can_review,Nguyễn Văn Nhất
+d22_wb13.jpg,"Bất đồng box trẻ S3: C (180,377,343,557), D (0,365,385,639)",fixed,"Box của D gần trùng box ghế sơ sinh, không ôm riêng người. Giữ box của C, kéo ybr xuống 580 để ôm đủ đầu bé (đối chiếu ảnh đã tăng sáng)",Nguyễn Văn Nhất
+d22_wb17.jpg,"Bất đồng box trẻ S3: C ytl=269, D ytl=300; box của C gần trùng tọa độ box ở wb04",fixed,Đỉnh tóc bé ở khoảng y≈300. C chỉnh ytl về 284,Nguyễn Văn Nhất
+d22_wb13.jpg,Pose: lượt gán đầu chưa có skeleton cho bé S3,fixed,"B bổ sung skeleton nhưng chỉ 5 điểm visible (dưới ngưỡng 6). Bản độc lập của D có 16 điểm visible, vị trí khớp với bản của B; các điểm định vị được trên ảnh tăng sáng. Reviewer chọn skeleton của D cho bản cuối",Nguyễn Văn Nhất
+d22_wb08.jpg,"Pose: bản độc lập của D gán ngược seat (bé S5, người lớn S3), mâu thuẫn với box OMS",confirmed,Bé ở ghế trẻ em bên trái ảnh nên là S3. Bản cuối dùng pose của B (đúng seat); D đã sửa lại bản của mình,Nguyễn Văn Nhất
+d22_wb08.jpg,"Bất đồng belt của trẻ S3: B unknown, D not_fastened",fixed,"Thân bé nhìn rõ, không có dây chéo vai–hông. Chốt not_fastened",Nguyễn Văn Nhất
+d22_wb09.jpg,Belt người lớn S5 là unknown dù ảnh đủ rõ,fixed,Không thấy dây chéo vai–hông ở vùng quan sát được. Đổi thành not_fastened,Nguyễn Văn Nhất
+d22_wb08.jpg,"Bất đồng cờ occluded của child_seat S3: B occluded=1, D occluded=0",confirmed,Quy ước nhóm: child_seat có trẻ ngồi bên trong bị chính trẻ che một phần nên occluded=1. Giữ bản của B,Nguyễn Văn Nhất
+d22_wb04.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb05.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb08.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb13.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb15.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb17.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb18.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb20.jpg,R_PENDING (REVIEW): box trẻ có can_review=true,ignored,Đúng guideline: trẻ trên ghế trẻ em được gán age=child và bật can_review để Coach duyệt. Đã đối chiếu ảnh,Nguyễn Văn Nhất
+d22_wb13.jpg,child_seat S3 có trẻ ngồi bên trong nhưng occluded=0,fixed,"Trẻ ngồi bên trong che một phần ghế nên theo quy ước nhóm cần occluded=1. Nguyễn Quốc Hưng đã sửa trong CVAT và export lại, tọa độ box không đổi",Nguyễn Văn Nhất
+d22_wb15.jpg,child_seat S5 có trẻ ngồi bên trong nhưng occluded=0,fixed,"Trẻ ngồi bên trong che một phần ghế nên theo quy ước nhóm cần occluded=1. Nguyễn Quốc Hưng đã sửa trong CVAT và export lại, tọa độ box không đổi",Nguyễn Văn Nhất
+d22_wb17.jpg,child_seat S3 có trẻ ngồi bên trong nhưng occluded=0,fixed,"Trẻ ngồi bên trong che một phần ghế nên theo quy ước nhóm cần occluded=1. Nguyễn Quốc Hưng đã sửa trong CVAT và export lại, tọa độ box không đổi",Nguyễn Văn Nhất
+d22_wb18.jpg,child_seat S3 có trẻ ngồi bên trong nhưng occluded=0,fixed,"Trẻ ngồi bên trong che một phần ghế nên theo quy ước nhóm cần occluded=1. Nguyễn Quốc Hưng đã sửa trong CVAT và export lại, tọa độ box không đổi",Nguyễn Văn Nhất
+d22_wb20.jpg,child_seat S5 có trẻ ngồi bên trong nhưng occluded=0,fixed,"Trẻ ngồi bên trong che một phần ghế nên theo quy ước nhóm cần occluded=1. Nguyễn Quốc Hưng đã sửa trong CVAT và export lại, tọa độ box không đổi",Nguyễn Văn Nhất
